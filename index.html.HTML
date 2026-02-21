@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>AlergIK - AI Allergy Scanner | Siguri Ushqimore</title>
+
+<meta name="description" content="AlergIK është aplikacion inteligjent që përdor AI për të analizuar produkte ushqimore dhe identifikuar alergjenët brenda sekondave. AlergIK AI Allergy Scanner for food safety.">
+
+<meta name="keywords" content="AlergIK, Allergy Scanner, AI food scanner, alergji ushqimore, artificial intelligence, food safety">
+
+<meta name="author" content="Nxënësit e Shkollës Besnik Sykja">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth;}
+
+body{
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:900;
+color:#00ffb3;
+}
+
+nav a{
+margin:0 15px;
+color:white;
+text-decoration:none;
+font-weight:500;
+}
+
+nav a:hover{color:#00ffb3;}
+
+.lang-btn{
+background:#00ffb3;
+color:black;
+padding:8px 15px;
+border:none;
+border-radius:20px;
+cursor:pointer;
+font-weight:600;
+}
+
+section{
+padding:120px 8%;
+min-height:100vh;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+flex-wrap:wrap;
+}
+
+.hero-text{max-width:550px;}
+
+.hero h1{font-size:50px;margin-bottom:20px;}
+
+.btn{
+padding:14px 30px;
+background:#00ffb3;
+color:black;
+border:none;
+border-radius:40px;
+cursor:pointer;
+font-weight:600;
+transition:0.3s;
+text-decoration:none;
+display:inline-block;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #00ffb3;
+}
+
+.ai-image{
+width:340px;
+border-radius:25px;
+box-shadow:0 20px 50px rgba(0,0,0,0.5);
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:black;
+margin-top:50px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">AlergIK</div>
+<button class="lang-btn" onclick="toggleLanguage()">EN</button>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+
+<h1 id="title">AlergIK – AI Allergy Scanner</h1>
+
+<p id="description">
+AlergIK përdor Inteligjencë Artificiale për të analizuar produkte ushqimore dhe për të identifikuar alergjenët brenda sekondave.
+</p>
+
+<a href="#" class="btn" id="downloadBtn">Shkarko së shpejti</a>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995" 
+alt="Artificial Intelligence scanning food ingredients"
+class="ai-image">
+
+</section>
+
+<section>
+<h2 id="whyTitle" style="text-align:center;font-size:40px;">Pse e krijuam?</h2>
+
+<p id="whyText" style="max-width:800px;margin:auto;text-align:center;margin-top:20px;font-size:18px;">
+Shumë persona me alergji ushqimore rrezikojnë shëndetin për shkak të mungesës së informacionit të qartë në etiketa. AlergIK ofron një zgjidhje të shpejtë dhe inteligjente.
+</p>
+</section>
+
+<section>
+<h2 id="teamTitle" style="text-align:center;font-size:40px;">Kush jemi ne?</h2>
+
+<p id="teamText" style="max-width:800px;margin:auto;text-align:center;margin-top:20px;font-size:18px;">
+Ne jemi një grup nxënësish nga shkolla “Besnik Sykja”. Ky projekt u krijua për panairin e inovacionit për të rritur sigurinë ushqimore.
+</p>
+</section>
+
+<footer>
+© 2026 AlergIK | AI Food Safety Innovation
+</footer>
+
+<script>
+let isEnglish = false;
+
+function toggleLanguage(){
+isEnglish = !isEnglish;
+
+if(isEnglish){
+document.documentElement.lang="en";
+title.innerText="AlergIK – AI Allergy Scanner";
+description.innerText="AlergIK uses Artificial Intelligence to analyze food products and identify allergens within seconds.";
+downloadBtn.innerText="Download Soon";
+whyTitle.innerText="Why did we create it?";
+whyText.innerText="Many people with food allergies risk their health due to unclear ingredient labels. AlergIK provides a fast and intelligent solution.";
+teamTitle.innerText="Who are we?";
+teamText.innerText="We are a group of students from 'Besnik Sykja' school. This project was created for the innovation fair to improve food safety.";
+document.querySelector(".lang-btn").innerText="SQ";
+}else{
+document.documentElement.lang="sq";
+title.innerText="AlergIK – AI Allergy Scanner";
+description.innerText="AlergIK përdor Inteligjencë Artificiale për të analizuar produkte ushqimore dhe për të identifikuar alergjenët brenda sekondave.";
+downloadBtn.innerText="Shkarko së shpejti";
+whyTitle.innerText="Pse e krijuam?";
+whyText.innerText="Shumë persona me alergji ushqimore rrezikojnë shëndetin për shkak të mungesës së informacionit të qartë në etiketa. AlergIK ofron një zgjidhje të shpejtë dhe inteligjente.";
+teamTitle.innerText="Kush jemi ne?";
+teamText.innerText="Ne jemi një grup nxënësish nga shkolla 'Besnik Sykja'. Ky projekt u krijua për panairin e inovacionit për të rritur sigurinë ushqimore.";
+document.querySelector(".lang-btn").innerText="EN";
+}
+}
+</script>
+
+</body>
+</html>
